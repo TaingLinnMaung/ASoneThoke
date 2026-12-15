@@ -1,0 +1,6 @@
+[submodule "frontend"]
+	path = frontend
+	url = /home/archlinux/Desktop/ASoneThoke/frontend
+[submodule "backend"]
+	path = backend
+	url = /home/archlinux/Desktop/ASoneThoke/backend

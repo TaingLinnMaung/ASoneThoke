@@ -1,0 +1,7 @@
+# Local development documentation
+/docs/
+
+# Local agent and credential configuration
+/.agents/
+/.codex/
+/.aws/
