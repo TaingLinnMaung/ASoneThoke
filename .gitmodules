@@ -1,6 +1,6 @@
 [submodule "frontend"]
 	path = frontend
-	url = /home/archlinux/Desktop/ASoneThoke/frontend
+	url = git@github.com:TaingLinnMaung/ASoneThokeFrontend.git
 [submodule "backend"]
 	path = backend
-	url = /home/archlinux/Desktop/ASoneThoke/backend
+	url = https://github.com/TaingLinnMaung/ASoneThokeAPI.git
